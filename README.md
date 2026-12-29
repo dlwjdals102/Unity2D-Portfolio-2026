@@ -27,7 +27,7 @@ Unity 6.3 LTS (6000.3.9f1) · C# · 1인 · 약 2개월 (2026.08 ~ 11)
 
 ## 구조
 
-**제가 쓴 코드는 [`Assets/_Project`](Assets/_Project) 안에만 있습니다.**
+**이 프로젝트의 코드는 [`Assets/_Project`](Assets/_Project) 안에만 있습니다.**
 받아 온 것은 [`Assets/ThirdParty`](Assets/ThirdParty) 에 모았고 출처는 맨 아래 표에 전부 적었습니다.
 
 **어셈블리를 넷으로 나누고 의존 방향을 한쪽으로 고정했습니다.**
